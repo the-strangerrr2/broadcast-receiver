@@ -1,0 +1,86 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.broadcastreceiverlogger"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+11-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:3:5-79
+11-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:3:22-76
+12    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+12-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:4:5-81
+12-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:4:22-78
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:5:5-77
+13-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:5:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+14-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:6:5-87
+14-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:6:22-84
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:7:5-77
+15-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:7:22-74
+16
+17    <application
+17-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:9:5-39:19
+18        android:allowBackup="true"
+18-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:10:9-35
+19        android:debuggable="true"
+20        android:extractNativeLibs="false"
+21        android:icon="@drawable/ic_launcher_foreground"
+21-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:11:9-56
+22        android:label="@string/app_name"
+22-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:12:9-41
+23        android:roundIcon="@drawable/ic_launcher_foreground"
+23-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:13:9-61
+24        android:supportsRtl="true"
+24-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:14:9-35
+25        android:testOnly="true"
+26        android:theme="@style/AppTheme" >
+26-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:15:9-40
+27        <activity
+27-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:17:9-24:20
+28            android:name="com.example.broadcastreceiverlogger.MainActivity"
+28-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:18:13-41
+29            android:exported="true" >
+29-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:19:13-36
+30            <intent-filter>
+30-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:20:13-23:29
+31                <action android:name="android.intent.action.MAIN" />
+31-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:21:17-69
+31-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:21:25-66
+32
+33                <category android:name="android.intent.category.LAUNCHER" />
+33-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:22:17-77
+33-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:22:27-74
+34            </intent-filter>
+35        </activity>
+36
+37        <service
+37-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:26:9-29:56
+38            android:name="com.example.broadcastreceiverlogger.MobileDataMonitorService"
+38-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:27:13-53
+39            android:exported="false"
+39-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:28:13-37
+40            android:foregroundServiceType="dataSync" />
+40-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:29:13-53
+41
+42        <receiver
+42-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:31:9-37:20
+43            android:name="com.example.broadcastreceiverlogger.BootReceiver"
+43-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:32:13-41
+44            android:exported="false" >
+44-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:33:13-37
+45            <intent-filter>
+45-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:34:13-36:29
+46                <action android:name="android.intent.action.BOOT_COMPLETED" />
+46-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:35:17-79
+46-->C:\Users\yass\Desktop\My Room\Android\broadcast receiver\app\src\main\AndroidManifest.xml:35:25-76
+47            </intent-filter>
+48        </receiver>
+49    </application>
+50
+51</manifest>
